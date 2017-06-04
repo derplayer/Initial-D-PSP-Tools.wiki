@@ -1,4 +1,4 @@
-// ### Initial D Virtual File System - VFS - For general use (*.BIN)
+*Initial D Virtual File System - VFS - For general use (.BIN)*
 
 Notes:
 Writeup example based on data\memscene\saveicon_r.bin
