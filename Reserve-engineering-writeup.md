@@ -101,6 +101,10 @@ Header for one layer is 0x0–0xAF Long
 Notes:  
 Successor to *.TM2 & *.TIM (PSX/PS2 -> for PSP & PS3)  
 GFX Multi-format with many possible formatting modes (Palette, DXT5, Raw)
+More infos under: [Link](https://www.psdevwiki.com/ps3/GimConv)
+
+Sony official tool for PS3 custom themes has a tool that can work with GIM files (gimconv):  
+[Link](http://webassetsa.scea.com/pscomauth/groups/public/documents/webasset/ps_ps3_customthemetoolbox.zip)
 
 ---
 
@@ -114,13 +118,6 @@ GFX Multi-format with many possible formatting modes (Palette, DXT5, Raw)
 | 0x06–0x1F  | Empty space for the rest of the header                       |
 
 > at logo gfx file : at end, the E3 Hex mask = palette
-
----
-
-## Tools
-
-Sony official tool for PS3 custom themes has a tool that can work with GIM files (gimconv):  
-http://webassetsa.scea.com/pscomauth/groups/public/documents/webasset/ps_ps3_customthemetoolbox.zip
 
 ---
 
